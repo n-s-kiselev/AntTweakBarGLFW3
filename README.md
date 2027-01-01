@@ -53,9 +53,7 @@ examples (`TwSimpleGLUT.c`, `TwDualGLUT.c`, `TwString.cpp`), the SDL/SFML
 examples, and the untouched legacy DirectX9/10/11 examples have been removed
 from `examples/` — `external/freeglut` has no buildable source for
 Linux/macOS (headers and prebuilt Windows DLLs only), and DirectX/SDL/SFML
-are out of scope for this GLFW3/Core-Profile-focused fork. See
-[`docs/plans/nob-build-system.md`](docs/plans/nob-build-system.md) for
-details.
+are out of scope for this GLFW3/Core-Profile-focused fork.
 
 Supported platforms: Linux, macOS, and Windows (MinGW). Only macOS has been
 build-verified directly; Linux/Windows compile flags are carried over from
@@ -90,9 +88,6 @@ rendered. This is now fixed:
   same way they were in the sibling
   [AntTweakBar-Legacy](https://github.com/n-s-kiselev/AntTweakBar-Legacy)
   repo.
-
-See [`docs/glfw3-cursor-integration.md`](docs/glfw3-cursor-integration.md)
-for the full root-cause analysis.
 
 ## License
 

@@ -23,7 +23,7 @@
 #include <stdbool.h>
 #include <math.h>
 
-// GLFW3 cursor binding (see docs/glfw3-cursor-integration.md): AntTweakBar
+// GLFW3 cursor binding: AntTweakBar
 // predates cursor-ownership models like GLFW3's and sets the system cursor
 // directly, which GLFW3 toolkits that reassert their own cursor on every
 // mouse move (e.g. macOS's Cocoa backend) silently overwrite. Installing

@@ -55,8 +55,7 @@
 // legacy DirectX9/10/11 examples have been removed from examples/ -
 // external/freeglut/ has no buildable source for Linux/macOS (headers +
 // prebuilt Windows DLLs only), and DirectX/SDL/SFML are out of scope for
-// this GLFW3/Core-Profile-focused project (see
-// docs/plans/nob-build-system.md).
+// this GLFW3/Core-Profile-focused project.
 static const char *examples[] = {
     EXAMPLES_FOLDER "TwSimpleGLFW21.c",
     EXAMPLES_FOLDER "TwSimpleGLFW33.c",
@@ -254,8 +253,7 @@ static bool build_object(const char *source, const char *folder, const char *tw_
     // header comment) - only the header is needed here, not GLFW_OBJ. The
     // symbols stay undefined in LIB_STATIC/LIB_SHARED and resolve at
     // final-link time against whichever single GLFW instance the consuming
-    // application itself initializes (see docs/plans/
-    // reapply-fork-changes-on-legacy-baseline.md Step 4b).
+    // application itself initializes.
     nob_cmd_append(&cmd, "-Wall", "-O3", "-fno-strict-aliasing", "-fPIC",
                         "-I" INCLUDE_FOLDER, "-I" GLAD_INCLUDE, "-I" GLFW_INCLUDE, tw_define);
     append_platform_defines(&cmd);
