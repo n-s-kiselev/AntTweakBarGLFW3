@@ -48,3 +48,5 @@ AGENTS.md
 CLAUDE.md
 PLANS.md
 /docs
+.DS_Store
+/.claude/
