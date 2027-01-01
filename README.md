@@ -14,6 +14,9 @@ GLFW2/FreeGLUT/OpenGL-compatibility-profile line of this library instead, see
 the sibling repository
 [n-s-kiselev/AntTweakBar-Legacy](https://github.com/n-s-kiselev/AntTweakBar-Legacy).
 
+For a C99 rewrite of AntTweakBar with GLFW3, SDL3, SFML3, and raylib backends,
+see [n-s-kiselev/AntTweakBarC99](https://github.com/n-s-kiselev/AntTweakBarC99).
+
 
 ## Building
 
